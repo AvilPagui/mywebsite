@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MySQL Website Example</title>
+    <style>
+        body { font-family: Arial; background-color: #f4f4f4; }
+        .container { width: 400px; margin: auto; padding: 20px; background: white; border-radius: 8px; }
+        input { width: 100%; padding: 10px; margin: 5px 0; }
+        button { background: green; color: white; padding: 10px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Submit Your Info</h2>
+        <form action="insert.php" method="POST">
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
